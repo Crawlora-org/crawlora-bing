@@ -2,6 +2,8 @@
 
 The official Java client for Crawlora's hosted Bing API. It exposes 5 endpoints covering web, news, image, and video search plus query suggestions. Requests use your `x-api-key`; the client does not connect to the upstream site directly.
 
+[Try in Playground](https://crawlora.net/playground/bing-search?utm_source=maven-central&utm_medium=referral&utm_campaign=platform-clients&utm_content=bing-java-playground) · [Sign up](https://crawlora.net/signup?utm_source=maven-central&utm_medium=referral&utm_campaign=platform-clients&utm_content=bing-java-signup) · [Get an API key](https://crawlora.net/app/api-keys?utm_source=maven-central&utm_medium=referral&utm_campaign=platform-clients&utm_content=bing-java-api-keys) · [Pricing](https://crawlora.net/pricing?utm_source=maven-central&utm_medium=referral&utm_campaign=platform-clients&utm_content=bing-java-pricing)
+
 ## Install
 
 ```xml
@@ -11,6 +13,16 @@ The official Java client for Crawlora's hosted Bing API. It exposes 5 endpoints 
   <version>0.2.0</version>
 </dependency>
 ```
+
+## Run the demo
+
+Set `CRAWLORA_API_KEY` in your shell. From the repository root, run:
+
+```sh
+mvn -q -f java/examples/quickstart/pom.xml compile exec:java
+```
+
+The demo prints up to five results as rank, title, and URL. For example, a row might look like `1  OpenAI  https://openai.com/`. Results vary by query and locale.
 
 ## Use
 

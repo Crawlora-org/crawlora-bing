@@ -2,6 +2,8 @@
 
 This PHP package calls Crawlora's hosted Bing API at `https://api.crawlora.net/api/v1`. It exposes 5 endpoints covering web, news, image, and video search plus query suggestions. It does not call or scrape Bing directly. Requests require a Crawlora API key and use your Crawlora account's service plan.
 
+[Try in Playground](https://crawlora.net/playground/bing-search?utm_source=packagist&utm_medium=referral&utm_campaign=platform-clients&utm_content=bing-php-playground) · [Sign up](https://crawlora.net/signup?utm_source=packagist&utm_medium=referral&utm_campaign=platform-clients&utm_content=bing-php-signup) · [Get an API key](https://crawlora.net/app/api-keys?utm_source=packagist&utm_medium=referral&utm_campaign=platform-clients&utm_content=bing-php-api-keys) · [Pricing](https://crawlora.net/pricing?utm_source=packagist&utm_medium=referral&utm_campaign=platform-clients&utm_content=bing-php-pricing)
+
 ## Install
 
 ```sh
@@ -21,6 +23,14 @@ $client->close();
 ```
 
 The client uses PHP cURL and JSON. Constructor options are `apiKey`, `baseUrl`, and `timeout`. Call the operation-specific method for direct access to each supported operation, or `request($operationId, $params, $responseType)` to dispatch by operation ID. Set `$responseType` to `text` for raw text output such as transcript formats. The package includes 5 API operations.
+
+The web search response puts organic results in `data.results`. To print ranks and titles:
+
+```php
+foreach ($result['data']['results'] ?? [] as $item) {
+    printf("%s %s %s\n", $item['position'], $item['title'], $item['url']);
+}
+```
 
 ## Supported Bing API endpoints
 

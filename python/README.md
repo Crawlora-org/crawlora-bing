@@ -5,6 +5,8 @@ Bing locally. A Crawlora account and `CRAWLORA_API_KEY` are required,
 and API use is billed under your Crawlora account. Crawlora is independent from and not endorsed by
 Bing or its owners.
 
+[Try in Playground](https://crawlora.net/playground/bing-search?utm_source=pypi&utm_medium=referral&utm_campaign=platform-clients&utm_content=bing-python-playground) · [Sign up](https://crawlora.net/signup?utm_source=pypi&utm_medium=referral&utm_campaign=platform-clients&utm_content=bing-python-signup) · [Get an API key](https://crawlora.net/app/api-keys?utm_source=pypi&utm_medium=referral&utm_campaign=platform-clients&utm_content=bing-python-api-keys) · [Pricing](https://crawlora.net/pricing?utm_source=pypi&utm_medium=referral&utm_campaign=platform-clients&utm_content=bing-python-pricing)
+
 ## Install
 
 ```sh
@@ -66,6 +68,14 @@ asyncio.run(main())
 ```
 
 See the [runnable example](https://github.com/Crawlora-org/crawlora-bing/blob/main/examples/python.py) for a complete usage example.
+
+## Track a domain's Bing ranking
+
+The [CSV example](https://github.com/Crawlora-org/crawlora-bing/blob/main/examples/bing_rank_csv.py) checks up to three pages at a fixed country and language. It records the first matching rank, or leaves it blank if the domain is outside the checked results. With the package installed and `CRAWLORA_API_KEY` set, run from the repository root:
+
+```sh
+python examples/bing_rank_csv.py 'open source web crawler' example.com > ranking.csv
+```
 
 ## Supported Bing API endpoints
 
