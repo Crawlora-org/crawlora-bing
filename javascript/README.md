@@ -3,6 +3,8 @@
 JavaScript and TypeScript client for Crawlora's hosted Bing API.
 It exposes 5 API endpoints for web, news, image, and video search plus query suggestions through [Crawlora](https://crawlora.net/?utm_source=npm&utm_medium=referral&utm_campaign=platform-clients&utm_content=bing-javascript-homepage). It does not run a browser or scrape Bing locally. A Crawlora account and `CRAWLORA_API_KEY` are required, and API use is billed under your Crawlora account. Crawlora is independent from and not endorsed by Bing or its owners.
 
+[Try in Playground](https://crawlora.net/playground/bing-search?utm_source=npm&utm_medium=referral&utm_campaign=platform-clients&utm_content=bing-javascript-playground) · [Sign up](https://crawlora.net/signup?utm_source=npm&utm_medium=referral&utm_campaign=platform-clients&utm_content=bing-javascript-signup) · [Get an API key](https://crawlora.net/app/api-keys?utm_source=npm&utm_medium=referral&utm_campaign=platform-clients&utm_content=bing-javascript-api-keys) · [Pricing](https://crawlora.net/pricing?utm_source=npm&utm_medium=referral&utm_campaign=platform-clients&utm_content=bing-javascript-pricing)
+
 ## Install
 
 ```sh

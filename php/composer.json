@@ -1,6 +1,6 @@
 {
   "name": "crawlora/bing",
-  "description": "Crawlora Bing API client with 5 endpoints for web, news, image, and video search plus query suggestions",
+  "description": "PHP client for Crawlora's hosted Bing API. Access web, news, image, and video search plus query suggestions.",
   "keywords": [
     "crawlora",
     "api-client",
@@ -40,6 +40,6 @@
   "homepage": "https://crawlora.net/?utm_source=packagist&utm_medium=referral&utm_campaign=platform-clients&utm_content=bing-php-homepage",
   "support": {
     "source": "https://github.com/Crawlora-org/crawlora-bing",
-    "docs": "https://crawlora.net/docs?utm_source=packagist&utm_medium=referral&utm_campaign=platform-clients&utm_content=bing-php-api-docs"
+    "docs": "https://github.com/Crawlora-org/crawlora-bing/blob/main/php/README.md"
   }
 }

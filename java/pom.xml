@@ -8,8 +8,8 @@
   <version>0.2.0</version>
   <packaging>jar</packaging>
   <name>Crawlora Bing Java Client</name>
-  <description>Java client for Crawlora's hosted Bing API, with web, news, image, and video search plus query suggestions. Requires a Crawlora API key.</description>
-  <url>https://crawlora.net/?utm_source=maven-central&amp;utm_medium=referral&amp;utm_campaign=platform-clients&amp;utm_content=bing-java-homepage</url>
+  <description>Java client for Crawlora's hosted Bing Search API. Get structured web, news, image, and video results plus query suggestions for keyword monitoring and search research. Requires a Crawlora API key.</description>
+  <url>https://crawlora.net/platforms/bing?utm_source=maven-central&amp;utm_medium=referral&amp;utm_campaign=platform-clients&amp;utm_content=bing-java-homepage</url>
   <licenses><license><name>MIT License</name><url>https://opensource.org/licenses/MIT</url><distribution>repo</distribution></license></licenses>
   <developers><developer><name>Crawlora</name><organization>Crawlora</organization><organizationUrl>https://crawlora.net/?utm_source=maven-central&amp;utm_medium=referral&amp;utm_campaign=platform-clients&amp;utm_content=bing-java-organization-homepage</organizationUrl></developer></developers>
   <scm>
